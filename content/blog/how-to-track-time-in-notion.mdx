@@ -1,0 +1,109 @@
+---
+title: "How to Track Time in Notion (2026 Guide: Databases, Timers & Widgets)"
+date: "2026-12-13"
+description: "Learn how to track time in Notion using databases, formulas, or embedded widgets. Free Blocs Pomodoro Timer included - no sign-up, no subscription."
+---
+
+## Key Takeaways
+
+- Notion has no native time-tracking feature, so you need either a manual database setup or an embedded widget.
+- Manual databases (with start/end time properties and formulas) work but require you to remember to log every session yourself.
+- Embedded widgets like the [Blocs](https://blocs.me) Pomodoro Timer run live inside your Notion page and are free, with no sign-up required.
+- For deeper tracking (daily/weekly streaks, custom durations), Blocs Pro costs a one-time $17 payment - not a subscription.
+
+The fastest way to track time in Notion is to embed a live timer widget directly into your page using an iframe, rather than building a manual database. A tool like the [Blocs Pomodoro Timer](/pomodoro-timer) runs inside your workspace for free, requires no sign-up, and starts counting the moment you load the page - unlike manual logging, which only works if you remember to fill it in every time.
+
+## Why doesn't Notion have a built-in timer?
+
+Notion is built as a flexible database and notes tool, not a dedicated time-tracking app, so it deliberately leaves time tracking to databases, formulas, or third-party embeds. This is the same reason Notion has no built-in weather, calendar countdown, or habit-streak features - it relies on its embed block and API to let other tools fill those gaps ([Notion's own productivity guides](https://www.notion.so/help/guides/time-block-your-way-to-productivity) point users toward manual templates or embedded apps for this reason).
+
+## What are the main ways to track time in Notion?
+
+There are three practical methods: a manual database with date/time properties and formulas, a linked third-party time-tracking app via the Notion API, or an embedded live widget using the native embed block. Each trades off setup effort against real-time accuracy.
+
+| Method | Setup time | Real-time tracking? | Cost |
+|---|---|---|---|
+| Manual database (properties + formulas) | 15-30 min | No (you log manually) | Free |
+| Third-party app synced via API | 10-20 min | Yes, but opens separate app | Often subscription-based |
+| Embedded widget (e.g., Blocs Pomodoro Timer) | Under 2 min | Yes, directly on the page | Free (Pro features $17 one-time) |
+
+### Setting up a manual time-tracking database
+
+Create a new database with properties for "Task," "Start Time," "End Time," and a formula property that subtracts the two to calculate duration. This method gives you full control over categorization and reporting, but it only works if you remember to start and stop the timer manually - most people abandon it within a week because logging feels like extra admin work.
+
+### Connecting a third-party app via the Notion API
+
+Apps like Toggl or Clockify can sync time entries into a Notion database through Notion's public API, giving you automated logging without leaving your tracking app. The downside is you're still working in two places: the tracker itself and the Notion database that mirrors it, which defeats some of the convenience of having everything in one workspace.
+
+### Embedding a live timer widget directly in Notion
+
+This is the fastest route: paste a widget URL into Notion's "Embed" block, resize it, and the timer runs live on the page itself. No separate app, no manual logging, and no API setup. Below is what the [Blocs Pomodoro Timer](/pomodoro-timer) looks like embedded this way.
+
+<WidgetEmbed src="/pomodoro" title="Blocs Pomodoro Timer" />
+
+To embed it yourself: type `/embed` in any Notion page, paste `https://blocs.me/pomodoro`, and resize the block. It works instantly with no account required.
+
+## How do you add a live timer widget to Notion?
+
+Open any Notion page, type `/embed`, paste the widget's URL (e.g., `blocs.me/pomodoro`), press enter, then drag the block edges to resize it. The widget loads as a live iframe and keeps running whenever that page is open - no coding or sign-up required.
+
+1. Go to the page where you want the timer.
+2. Type `/embed` and select the "Embed" block.
+3. Paste the widget URL and press enter.
+4. Resize the block to fit your layout.
+
+## Is it better to track time with a Pomodoro timer or a database?
+
+A Pomodoro-style timer is better for staying focused during active work sessions, while a database is better for retroactive reporting (billing clients, logging hours worked). Most people get the best results combining both: use a live timer like Blocs for focus sessions, and log totals in a simple database afterward if you need records for invoicing or review.
+
+If you're specifically trying to build focus habits rather than log billable hours, see our guide on [how to use a Pomodoro timer in Notion](https://blocs.me/blog/how-to-use-a-pomodoro-timer-in-notion) for session-length recommendations.
+
+## What can you track for free vs. with Blocs Pro?
+
+The free tier of Blocs includes the Pomodoro Timer, Water Tracker, and Habit Tracker with default settings and no sign-up. Blocs Pro unlocks custom session durations, daily/weekly/monthly analytics, unlimited habits, theme customization, and additional widgets like the Countdown Timer and Clock & Timer - all for a single $17 one-time payment rather than a recurring subscription.
+
+| Feature | Free | Pro ($17 one-time) |
+|---|---|---|
+| Pomodoro Timer | Yes (default lengths) | Custom durations |
+| Session history/analytics | No | Daily/weekly/monthly |
+| Countdown Timer | No | Yes |
+| Clock & Timer widget | No | Yes |
+| Theme customization | No | Yes |
+| Cloud sync across devices | No | Yes |
+
+Full pricing details are on the [Blocs pricing page](/pricing).
+
+## What are common mistakes when tracking time in Notion?
+
+- **Forgetting to log manually:** Manual database entries only work if you remember to update them every session - most trackers fail here within days.
+- **Overcomplicating the database:** Adding too many properties (tags, clients, projects) before you've proven you'll actually use the system daily.
+- **Switching apps mid-task:** Using a separate time-tracking app breaks flow because you leave Notion to start/stop the timer.
+- **No visual feedback:** A plain database row doesn't show elapsed time at a glance the way a live embedded timer does.
+
+## FAQs
+
+### Does Notion have a built-in time tracker?
+
+No. Notion has no native time-tracking feature; you need to build a manual database, connect a third-party app via the API, or embed a widget using Notion's embed block.
+
+### Can I embed a free timer in Notion without signing up?
+
+Yes. The [Blocs Pomodoro Timer](/pomodoro-timer) is free and works by pasting its URL into Notion's embed block - no account creation needed.
+
+### Will an embedded timer widget sync across my devices?
+
+Basic free widgets reset per session and don't sync. Cloud sync across devices is a Blocs Pro feature, available for a one-time $17 payment.
+
+### Can I track multiple projects' time separately in Notion?
+
+Yes, if you use a database approach with a "Project" property, or embed multiple timer widgets on different project pages. Blocs Pro's analytics also break down session history over time.
+
+### Is a Pomodoro timer the same as time tracking?
+
+Not exactly. A Pomodoro timer measures focused work intervals (typically 25 minutes), while time tracking generally refers to logging total hours spent on a task - you can use both together.
+
+### What's the fastest way to start tracking time in Notion today?
+
+Paste `blocs.me/pomodoro` into a Notion embed block. It takes under two minutes and requires no sign-up or setup.
+
+**Ready to start?** Try the [free Blocs Pomodoro timer](/pomodoro-timer) in your Notion workspace today, or explore the [full widget lineup](/pricing) if you want analytics and custom durations.
