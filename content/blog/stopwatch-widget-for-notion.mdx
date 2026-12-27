@@ -1,0 +1,90 @@
+---
+title: "Stopwatch Widget for Notion: Best Free & Pro Options (2026)"
+date: "2026-12-26"
+description: "Notion has no built-in stopwatch. Blocs' Clock & Timer widget embeds in any page, tracks elapsed time, and costs $17 one-time, no subscription."
+---
+
+The closest thing to a real stopwatch widget for Notion is [Blocs'](https://blocs.me) Clock & Timer widget, which embeds directly into any Notion page as a live iframe and runs independently of your database formulas. It's a Blocs Pro feature ($17 one-time, not a subscription), while Blocs' free Pomodoro Timer covers count-down work sessions with no sign-up required. Notion itself has zero native stopwatch function, so most people are currently stuck using formula hacks or switching to a separate app.
+
+## Key Takeaways
+
+- Notion has no built-in stopwatch, people usually fake one with date-difference formulas or leave the app entirely.
+- Blocs' Clock & Timer widget embeds directly in Notion and is the most "native-feeling" elapsed-time tool available as of December 2026.
+- Blocs' free Pomodoro Timer is a solid no-cost alternative if you just need timed intervals rather than open-ended elapsed time.
+- Blocs Pro unlocks the Clock & Timer widget plus Countdown, Progress Bar, Calendar, Quote of the Day, and Weather widgets for a single $17 payment.
+- Formula-based "stopwatches" in Notion databases require you to manually set a start property and don't actually run live on screen.
+
+## What is a stopwatch widget for Notion?
+
+A stopwatch widget for Notion is a small embedded tool that displays and counts elapsed time directly on a page, instead of requiring a database or external app. It's used for tracking study sessions, deep work blocks, workouts, or any task where you want to see time ticking up in real time without leaving your workspace.
+
+## Does Notion have a built-in stopwatch?
+
+No. Notion does not include a native stopwatch feature. The usual workaround is a database with a "Start Time" property and a formula column calculating `dateBetween(now(), prop("Start Time"), "minutes")`, but this only updates when the page reloads, it doesn't run live like an actual stopwatch (see Notion's own [formula documentation](https://www.notion.so/help) for how these date functions work).
+
+## What is the best stopwatch widget for Notion in 2026?
+
+As of December 2026, Blocs' Clock & Timer widget is the best available option for stopwatch-style tracking inside Notion. It embeds as a live iframe that updates in real time, supports theme customization to match your workspace, and is part of the one-time $17 Blocs Pro bundle rather than a monthly subscription. For simpler needs, Blocs' free Pomodoro Timer handles count-down intervals without any payment or account.
+
+Here's what the Clock & Timer widget looks like embedded:
+
+<WidgetEmbed src="/clock" title="Blocs Clock & Timer" height="200px" maxWidth="500px" />
+
+| Method | Runs live in Notion? | Cost | Setup effort |
+|---|---|---|---|
+| Formula-based database "stopwatch" | No (only updates on refresh) | Free | Medium (manual formulas) |
+| Separate stopwatch app/browser tab | No (you leave Notion) | Free-ish | Low, but breaks workflow |
+| Blocs Clock & Timer widget | Yes, live iframe | $17 one-time (Blocs Pro) | Low (paste embed URL) |
+| Blocs Pomodoro Timer | Yes, live iframe (count-down) | Free | Low (paste embed URL) |
+
+## How do I add a stopwatch-style widget to Notion?
+
+Create an embed block in Notion, paste the Blocs widget URL (such as blocs.me/clock or blocs.me/pomodoro), and resize it on the page. No plugin installation or code is required since the widget runs as a standard web embed.
+
+### Setup steps
+
+- Open the Notion page where you want the timer.
+- Type `/embed` and paste the widget URL (e.g., [blocs.me/clock-widget](https://blocs.me/clock-widget) or [blocs.me/pomodoro-timer](https://blocs.me/pomodoro-timer)).
+- Resize the embed block to fit your layout.
+- If using Blocs Pro, sign in once via [blocs.me/sign-in](https://blocs.me/sign-in) to sync settings across devices.
+
+## What's free and what requires Blocs Pro?
+
+The free tier covers the Pomodoro Timer, Water Tracker, and Habit Tracker with default settings and no sign-up. Stopwatch-style elapsed-time tracking via the Clock & Timer widget, along with the Countdown Timer, Progress Bar, Calendar, Quote of the Day, and Weather widgets, are part of Blocs Pro for a single $17 payment, not a subscription. Pro also adds custom durations, unlimited habits, analytics/streaks, theme customization, no branding, and cloud sync. Full details are on the [pricing page](https://blocs.me/pricing).
+
+Want to try the free timer first? Here's the Pomodoro Timer:
+
+<WidgetEmbed src="/pomodoro" title="Blocs Pomodoro Timer" />
+
+## FAQs
+
+### Is there a free stopwatch widget for Notion?
+
+Not a true count-up stopwatch. Blocs' free tier includes a Pomodoro Timer (count-down), Water Tracker, and Habit Tracker, no sign-up required, while live elapsed-time tracking sits in the Pro Clock & Timer widget.
+
+### Can I use Notion formulas as a stopwatch?
+
+You can approximate one with a date-difference formula, but it only recalculates when the page refreshes, it won't visibly count up in real time the way a dedicated widget does.
+
+### Does Blocs work on mobile Notion?
+
+Yes, Blocs widgets are standard web embeds, so they render inside the Notion mobile app the same way they do on desktop.
+
+### Is Blocs Pro a subscription?
+
+No. Blocs Pro is a single $17 one-time payment for lifetime access to all widgets, including Clock & Timer, Countdown, Progress Bar, Calendar, Quote of the Day, and Weather.
+
+### What's the difference between a timer and a stopwatch?
+
+A timer (like Blocs' Pomodoro Timer) counts down from a set duration, while a stopwatch counts up from zero to track how long something takes, which is what the Clock & Timer widget is built for.
+
+## Related reading
+
+- [Notion Clock Widget: Full Guide](https://blocs.me/blog/notion-clock-widget)
+- [Best Time-Tracking Notion Widgets](https://blocs.me/blog/best-time-tracking-notion-widgets)
+- [Timer Widget for Notion](https://blocs.me/blog/timer-widget-for-notion)
+- [Aesthetic Notion Pomodoro Timer Widget](https://blocs.me/blog/aesthetic-notion-pomodoro-timer-widget)
+
+## Try a live timer in your workspace
+
+Start with the free [Pomodoro Timer](https://blocs.me/pomodoro-timer), or unlock elapsed-time tracking with the [Clock & Timer widget](https://blocs.me/clock-widget) via [Blocs Pro](https://blocs.me/pricing), one-time $17, no subscription.
