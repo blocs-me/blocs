@@ -1,0 +1,81 @@
+---
+title: "Wishlist Tracker for Notion: How to Build One Free (2026 Guide)"
+date: "2026-12-31"
+description: "Build a free wishlist tracker in Notion using a database, then pair it with Blocs' free countdown timer and progress bar widgets to track sales and savings."
+---
+
+The fastest way to run a wishlist tracker in Notion is a simple database (Item, Price, Priority, Link, Status) paired with two widgets a plain table can't do on its own: a live countdown to a sale or birthday, and a visual progress bar for savings. Blocs doesn't ship a dedicated wishlist widget yet, but its free Countdown Timer and Pro Progress Bar cover the two things a static list can't: urgency and progress.
+
+- **Best setup:** Notion database + embedded [Countdown Timer](https://blocs.me/countdown-timer) (free) + [Progress Bar](https://blocs.me/progress-bar-widget) (Pro)
+- **Who it's for:** anyone tracking gift ideas, big purchases, or savings goals inside an existing Notion workspace
+- **Trade-off:** no single "wishlist" widget exists yet from Blocs or most competitors, so you're combining a database with 1-2 widgets
+- **Cost:** fully free with a database + Countdown Timer; $17 one-time for Blocs Pro unlocks the Progress Bar and 5 other widgets ([blocs.me/pricing](https://blocs.me/pricing))
+
+## What is a wishlist tracker in Notion?
+
+A wishlist tracker in Notion is a database (table, board, or gallery view) that lists items you want to buy, along with fields like price, priority, link, and purchase status. It's the same structure as a to-do list, just applied to shopping instead of tasks. Notion's own [template gallery](https://www.notion.so/templates) lists dozens of community-built gift and wishlist templates, which confirms the demand, but almost none of them are interactive or embeddable, they're static tables you have to update by hand.
+
+## How do you build a wishlist tracker in Notion?
+
+Create a new database with five properties: Item (title), Price (number), Priority (select: Low/Medium/High), Link (URL), and Status (select: Wishlist/Saving/Bought). Add a filtered view for "Still Wishlist" and sort by Priority. This takes about five minutes and gives you a working tracker with zero plugins.
+
+- **Step 1:** Add a new page and insert a Table or Board database.
+- **Step 2:** Add Price, Priority, Link, and Status properties.
+- **Step 3:** Build a filtered view to hide items marked "Bought."
+- **Step 4:** Embed a widget below the database for anything a table can't show, like a countdown or a savings bar (details below).
+
+## Does Blocs have a wishlist tracker widget?
+
+Not yet. Blocs currently offers nine widgets (Pomodoro Timer, Water Tracker, Habit Tracker, Countdown Timer, Progress Bar, Clock & Timer, Calendar, Quote of the Day, and Weather), but no dedicated wishlist widget. A purpose-built wishlist tracker is on the roadmap. In the meantime, two existing widgets cover most of what people actually want from one: a countdown to a sale date or birthday, and a visual progress bar for savings.
+
+## What widgets pair well with a wishlist tracker?
+
+The [Countdown Timer](https://blocs.me/countdown-timer) and [Progress Bar](https://blocs.me/progress-bar-widget) pair best with a wishlist database, because they add the two elements a static table can't show: time pressure and savings progress. Drop either one directly below your wishlist database on the same Notion page.
+
+Use the Countdown Timer to count down to a birthday, a sale, or a launch date for an item on your list:
+
+<WidgetEmbed src="/countdown" title="Blocs Countdown Timer" height="200px" maxWidth="500px" />
+
+Use the Progress Bar to track how close you are to saving up for a big-ticket item:
+
+<WidgetEmbed src="/progress-bar" title="Blocs Progress Bar" height="150px" maxWidth="500px" />
+
+Both widgets live inside your Notion page as an iframe, so there's no separate app to check and no manual math to update your savings total yourself. For more on setup, see [how to add a countdown timer to Notion](https://blocs.me/blog/how-to-add-a-countdown-timer-to-notion) and [how to add a progress bar to Notion](https://blocs.me/blog/how-to-add-a-progress-bar-to-notion).
+
+## Free vs. Pro: what you get
+
+| Feature | Free | Pro ($17 one-time) |
+|---|---|---|
+| Notion wishlist database | Yes (native Notion) | Yes (native Notion) |
+| Countdown Timer widget | Yes, basic | Custom dates, no branding |
+| Progress Bar widget | Not included | Custom goals, themes |
+| Habit Tracker (for recurring saving habits) | Yes, basic | Unlimited habits, analytics |
+| Cloud sync across devices | No | Yes |
+
+Blocs Pro is a one-time $17 payment, not a subscription, and it unlocks the Progress Bar along with the [other goal-tracking widgets](https://blocs.me/blog/best-goal-tracking-notion-widgets) Blocs offers. See full details on the [pricing page](https://blocs.me/pricing).
+
+## FAQs
+
+### Is there a free wishlist tracker for Notion?
+
+Yes. Notion's native database feature lets you build a free wishlist tracker with no plugins or subscriptions. For added features like countdowns, you can embed Blocs' free Countdown Timer at no cost.
+
+### Can I embed a widget next to my wishlist database?
+
+Yes. Notion supports embedding any iframe URL, including Blocs widgets, directly on the same page as your database. Paste the widget URL and resize the embed block to sit beside or below your table.
+
+### Will Blocs build a dedicated wishlist widget?
+
+A dedicated wishlist widget is on Blocs' roadmap but not yet released. Until then, the Countdown Timer and Progress Bar widgets cover most wishlist use cases like savings goals and gift deadlines.
+
+### How do I track savings toward a wishlist item in Notion?
+
+Add a Progress Bar widget below your wishlist database and set the goal to the item's price. Update the current value as you save, and the bar fills in visually without any formulas or manual calculation.
+
+### Is Blocs Pro a subscription?
+
+No. Blocs Pro is a one-time payment of $17 for lifetime access to all widgets, including the Progress Bar, Countdown Timer, Calendar, Clock, Quote of the Day, and Weather widgets.
+
+## Try it in your workspace
+
+Start with a free Notion database for your wishlist, then embed the free [Countdown Timer](https://blocs.me/countdown-timer) for any deadline-based items. If you're saving toward something specific, [upgrade to Pro](https://blocs.me/pricing) for the Progress Bar and the rest of the Blocs widget set.
